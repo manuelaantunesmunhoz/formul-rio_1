@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+
+:root {
+    font-size: 62.5%;
+}
+
+body {
+    font-size: 1.6rem;
+    background-color: rgb(103, 156, 82);
+    color: white;
+    
+}
+
+#page {
+    max-width: 120rem;
+    margin-inline: auto;
+}
+
+header {
+    padding-block: 3rem;
+    text-align: center;
+}
+
+fieldset {
+    padding: 2rem;
+    border-radius: 1rem;
+    margin-bottom: 3rem;
+}
+
+fieldset div {
+    margin-bottom: 1rem;
+    
+     
+    label {
+        display: block;
+        margin-bottom: .5rem;
+    }
+
+    input {
+        padding: 1rem;
+        border-radius: 1rem;
+        border: none;
+        outline: none;
+        color:rgb(3, 85, 3);
+    }
+
+    input:focus {
+        outline: .2px solid rgb(3, 85, 3);
+    }
+
+    input[type=checkbox],
+    input[type=radio] {
+        outline: none;
+    }
+
+    input[type=checkbox] + label,
+    input[type=radio] + label {
+        display: inline;
+    }
+
+    select {
+        padding: 1rem;
+        border-radius: 1rem;
+        outline: none;
+    }
+}
+
+@media(max-width: 600px){
+    body {
+        padding-inline: 1rem;
+    }
+}
+
+button {
+    padding: 1rem;
+    width: 10rem;
+    margin-bottom: 2rem;
+    border-radius: 1rem;
+    border: none;
+    background-color: green;
+    color: white;
+    font-size: 700;
+}
+
+button:hover {
+    cursor: pointer;
+    background-color: rgb(49, 173, 49);
+    transition: .4s;
+}
+
